@@ -14,7 +14,7 @@ setup(
         'openai==1.0.0',
         'transformers==4.36.0',
         'pydantic==1.10.7',
-        'Flask==3.0.0',
+        'Flask==3.1.3',
         'yara-python==4.3.1',
         'configparser==5.3.0',
         'pandas==2.0.0',
